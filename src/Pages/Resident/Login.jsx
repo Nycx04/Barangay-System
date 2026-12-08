@@ -1,9 +1,11 @@
 import { useState } from 'react';
 import './Login.css';
+import { useNavigate } from 'react-router-dom';
 
 function Login() {
 
     const [role, setRole] = useState('resident');
+    const navigate = useNavigate();
 
     return (
         <div className="login-container">
@@ -25,14 +27,14 @@ function Login() {
                             className={role === 'resident' ? 'role-btn active' : 'role-btn'}
                             onClick={() => setRole('resident')}
                         >
-                            👤 Resident
+                            Resident
                         </button>
 
                         <button
                             className={role === 'admin' ? 'role-btn active' : 'role-btn'}
                             onClick={() => setRole('admin')}
                         >
-                            🛡️ Admin
+                            Admin
                         </button>
 
                     </div>
@@ -53,7 +55,7 @@ function Login() {
                         <a href="#">Forgot password?</a>
                     </div>
 
-                    <button className="login-btn">
+                    <button className="login-btn" onClick={() => navigate("/Dashboard")}>
                         Login as {role === 'resident' ? 'Resident' : 'Admin'}
                     </button>
 
