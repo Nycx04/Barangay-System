@@ -22,12 +22,12 @@ function Dashboard() {
 
   return (
     <div className="page">
-      <PageHeader title="Dashboard" subtitle="Welcome back, Maria. Here is a summary of your barangay account.">
+      <PageHeader title="Dashboard" subtitle="Welcome back, CordotoPogi. Here is a summary of your barangay account.">
         <Link to="/request-document" className="btn">New Document Request</Link>
       </PageHeader>
 
       <section className="card profile">
-        <div className="av">MS</div>
+        <div className="av">JD</div>
         <div className="grow" style={{ minWidth: 220 }}>
           <b style={{ fontSize: 18 }}>{resident.firstName} {resident.lastName}</b>
           <div className="sub">Resident ID {resident.id}</div>

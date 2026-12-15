@@ -1,15 +1,15 @@
 // All sample data in one place. Replace with API calls later.
 export const resident = {
-  firstName: 'Maria', middleName: 'Reyes', lastName: 'Santos', id: 'BRG-2026-00123',
-  birthdate: '1995-04-12', sex: 'Female', civil: 'Single',
-  email: 'maria.santos@email.com', contact: '0917 000 0000',
+  firstName: 'John Dave', middleName: 'Lagat', lastName: 'Cordoto', id: 'BRG-2026-00123',
+  birthdate: '2006-07-04', sex: 'Male', civil: 'Single',
+  email: 'johndavcordoto@email.com', contact: '0917 000 0000',
   address: 'Blk 5 Lot 12, Sampaguita St.', purok: 'Purok 3',
-  householdNo: 'HH-0045', head: 'Roberto Santos',
+  householdNo: 'HH-0045', head: 'Kevin Cabarroguis',
   members: [
-    { name: 'Roberto Santos', rel: 'Father (Household Head)' },
-    { name: 'Elena Santos', rel: 'Mother' },
-    { name: 'Maria Santos', rel: 'Self' },
-    { name: 'Joshua Santos', rel: 'Brother' },
+    { name: 'Kevin Cabarroguis', rel: 'Father (Household Head)' },
+    { name: 'Ramon Tan', rel: 'Mother' },
+    { name: 'John Dave Cordoto', rel: 'Self' },
+    { name: 'Lance De Leon', rel: 'Brother' },
   ],
 }
 
