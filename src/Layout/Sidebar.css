@@ -1,7 +1,11 @@
-.Parent{
-    display:flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    background-color: green;
-}
+/* Sidebar owns APPEARANCE only */
+.sidebar-nav { height: 100%; display: flex; flex-direction: column; background: var(--g900); color: #EDE6D3; padding: 20px 14px; overflow-y: auto; }
+.sb-title { padding: 4px 8px 22px; display: flex; flex-direction: column; gap: 2px; }
+.sb-title h2 { font-size: 18px; color: #fff; }
+.sb-title small { color: var(--b300); font-size: 12px; text-transform: uppercase; letter-spacing: .08em; }
+.sb-links { display: flex; flex-direction: column; gap: 4px; flex: 1; }
+.sb-link { display: flex; align-items: center; min-height: 44px; padding: 0 12px; border-radius: 10px; color: #EDE6D3; text-decoration: none; font-weight: 500; }
+.sb-link:hover { background: var(--g800); }
+.sb-link.active { background: var(--b100); color: var(--g900); font-weight: 700; }
+.sb-logout { min-height: 44px; margin-top: 12px; border: 1px solid #55745F; background: transparent; color: #EDE6D3; border-radius: 10px; font-weight: 600; }
+.sb-logout:hover { background: var(--g800); }
